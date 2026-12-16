@@ -1,0 +1,40 @@
+{
+  "name": "isaiah-it-support-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend of Isaiah IT Support, the AI-Powered IT Support Issues and Resolution Management System (SRS v1.0)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "setup": "node src/seed/setup.js",
+    "test": "node --test --test-concurrency=1 \"tests/unit/*.test.js\" \"tests/api/*.test.js\"",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:api": "node --test --test-concurrency=1 \"tests/api/*.test.js\"",
+    "test:coverage": "node --test --test-concurrency=1 --experimental-test-coverage \"tests/unit/*.test.js\" \"tests/api/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.4",
+    "pdfkit": "^0.21.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^11.4.0",
+    "socket.io-client": "^4.8.4"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}

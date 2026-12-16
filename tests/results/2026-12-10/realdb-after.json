@@ -1,0 +1,101 @@
+{
+ "database": "isaiah_it_support",
+ "at": "2026-12-10T10:12:59.989Z",
+ "collections": {
+  "accountrequests": {
+   "documents": 1,
+   "indexes": 3,
+   "sha256": "11b3edd016261960"
+  },
+  "articles": {
+   "documents": 0,
+   "indexes": 2,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "auditlogs": {
+   "documents": 11,
+   "indexes": 3,
+   "sha256": "50b04c014e138fcc"
+  },
+  "categories": {
+   "documents": 6,
+   "indexes": 3,
+   "sha256": "dab08eab0bcd8dfc"
+  },
+  "conversationreads": {
+   "documents": 2,
+   "indexes": 2,
+   "sha256": "8038c0360edf9140"
+  },
+  "counters": {
+   "documents": 2,
+   "indexes": 1,
+   "sha256": "351d2fb8239b31d5"
+  },
+  "emaildeliveries": {
+   "documents": 7,
+   "indexes": 1,
+   "sha256": "bc14522267b5d19f"
+  },
+  "loginchallenges": {
+   "documents": 0,
+   "indexes": 4,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "messages": {
+   "documents": 3,
+   "indexes": 2,
+   "sha256": "e1decb788029577c"
+  },
+  "misconductreports": {
+   "documents": 0,
+   "indexes": 5,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "notifications": {
+   "documents": 4,
+   "indexes": 2,
+   "sha256": "bba85262c52a7b12"
+  },
+  "passwordresets": {
+   "documents": 0,
+   "indexes": 4,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "priorityrules": {
+   "documents": 0,
+   "indexes": 2,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "refreshsessions": {
+   "documents": 3,
+   "indexes": 5,
+   "sha256": "ea8fdb52fa1ce503"
+  },
+  "settings": {
+   "documents": 1,
+   "indexes": 2,
+   "sha256": "ad0e361533a33dd7"
+  },
+  "slarules": {
+   "documents": 0,
+   "indexes": 2,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "storedfiles": {
+   "documents": 0,
+   "indexes": 2,
+   "sha256": "4f53cda18c2baa0c"
+  },
+  "tickets": {
+   "documents": 1,
+   "indexes": 7,
+   "sha256": "0a703a20644ce4fc"
+  },
+  "users": {
+   "documents": 3,
+   "indexes": 3,
+   "sha256": "9b277cbc2100de20"
+  }
+ }
+}
